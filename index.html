@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>صَفّي</title>
+<meta name="claude:search" content="صَفّي: تطبيق عربي لتحدي الكركبة والفوضى. تختار قسم (غرفة، مطبخ، جوال، شنطة، سيارة) فيعطيك مهمة ترتيب سريعة ومؤقت خمس دقايق. تصميم دافئ بالبرتقالي مع شعار مؤقت ولمعة. يشبه تطبيقات تحدي التنظيف والخمس دقايق.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbf4ea;--card:#fff;--tx:#2a1f17;--mut:#8a7a6c;--ac:#f2600c;--ac2:#fff;--soft:#ffe6d3;--ln:#f0e3d3;--ok:#2f9e44;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1a1410;--card:#261e18;--tx:#fbeee0;--mut:#a89684;--ac:#ff8a4c;--ac2:#1a1410;--soft:#3a2a1e;--ln:#3a2e24;--ok:#51cf66}}
+:root[data-theme="dark"]{--bg:#1a1410;--card:#261e18;--tx:#fbeee0;--mut:#a89684;--ac:#ff8a4c;--ac2:#1a1410;--soft:#3a2a1e;--ln:#3a2e24;--ok:#51cf66}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--tx);font-family:"Tajawal","Segoe UI",Tahoma,system-ui,sans-serif}
+main{max-width:480px;margin:0 auto;padding:18px 16px 40px}
+.brand{display:flex;align-items:center;gap:12px;margin-bottom:6px}
+.brand svg{width:56px;height:56px;flex:none}
+.brand h1{font-size:34px;font-weight:900;margin:0;line-height:1;letter-spacing:-.5px}
+.brand p{margin:4px 0 0;color:var(--mut);font-size:14px}
+.stats{display:flex;gap:8px;margin:18px 0}
+.stat{flex:1;background:var(--card);border:1px solid var(--ln);border-radius:16px;padding:10px 4px;text-align:center}
+.stat b{display:block;font-size:24px;font-weight:900;color:var(--ac)}
+.stat span{font-size:12px;color:var(--mut)}
+h2{font-size:16px;margin:4px 2px 10px;color:var(--mut);font-weight:500}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tile{background:var(--card);border:1px solid var(--ln);border-radius:20px;padding:16px 10px;text-align:center;font:inherit;color:var(--tx);cursor:pointer;transition:transform .1s}
+.tile:active{transform:scale(.96)}
+.tile i{display:block;font-style:normal;font-size:34px;margin-bottom:4px}
+.tile span{font-weight:700;font-size:16px}
+.rand{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;margin-top:14px;border:0;border-radius:20px;padding:18px;background:var(--ac);color:var(--ac2);font:inherit;font-size:20px;font-weight:900;cursor:pointer;box-shadow:0 8px 20px -8px var(--ac)}
+.rand:active{transform:scale(.98)}
+.hide{display:none!important}
+.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.back{border:0;background:var(--soft);color:var(--ac);border-radius:999px;padding:8px 14px;font:inherit;font-weight:700;cursor:pointer}
+.pill{background:var(--soft);color:var(--ac);border-radius:999px;padding:6px 14px;font-weight:700;font-size:14px}
+.card{background:var(--card);border:1px solid var(--ln);border-radius:28px;padding:26px 18px 20px;text-align:center}
+.emo{font-size:52px}
+.task{font-size:24px;font-weight:900;line-height:1.5;margin:8px 0 0}
+.ring{position:relative;width:200px;height:200px;margin:18px auto 8px}
+.ring svg{transform:rotate(-90deg)}
+.ring .t{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:48px;font-weight:900;font-variant-numeric:tabular-nums;direction:ltr}
+.ring .t small{font-size:13px;font-weight:500;color:var(--mut);direction:rtl}
+.btn{display:block;width:100%;border:0;border-radius:18px;padding:16px;font:inherit;font-size:18px;font-weight:900;cursor:pointer;margin-top:10px;background:var(--ac);color:var(--ac2)}
+.btn.sec{background:var(--soft);color:var(--ac);font-weight:700;font-size:16px}
+.fin{background:var(--soft);border-radius:18px;padding:14px;margin-top:6px;font-weight:700;color:var(--ok);font-size:19px}
+</style>
+</head>
+<body>
+<main>
+<section id="home">
+<div class="brand">
+<svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="18" fill="var(--ac)"/><circle cx="32" cy="34" r="18" fill="none" stroke="var(--ac2)" stroke-width="5" stroke-dasharray="85 113" stroke-linecap="round" transform="rotate(-90 32 34)"/><path d="M32 25l2.6 6.4 6.4 2.6-6.4 2.6L32 43l-2.6-6.4L23 34l6.4-2.6z" fill="var(--ac2)"/><rect x="28" y="8" width="8" height="6" rx="3" fill="var(--ac2)"/></svg>
+<div><h1>صَفّي</h1><p>خمس دقايق وصفّي الكركبة</p></div>
+</div>
+<div class="stats">
+<div class="stat"><b id="sDone">0</b><span>تحدي خلصته</span></div>
+<div class="stat"><b id="sStreak">0</b><span>أيام متتالية</span></div>
+<div class="stat"><b id="sMin">0</b><span>دقيقة ترتيب</span></div>
+</div>
+<h2>وش تبي تصفّي اليوم؟</h2>
+<div class="grid" id="grid"></div>
+<button class="rand" id="rand">🎲 فاجئني</button>
+</section>
+
+<section id="play" class="hide">
+<div class="top"><button class="back" id="back">→ رجوع</button><span class="pill" id="pCat"></span></div>
+<div class="card">
+<div class="emo" id="pEmo"></div>
+<div class="task" id="pTask"></div>
+<div class="ring">
+<svg width="200" height="200" viewBox="0 0 200 200"><circle cx="100" cy="100" r="90" fill="none" stroke="var(--soft)" stroke-width="12"/><circle id="arc" cx="100" cy="100" r="90" fill="none" stroke="var(--ac)" stroke-width="12" stroke-linecap="round" stroke-dasharray="565.5" stroke-dashoffset="0"/></svg>
+<div class="t"><span id="clock">5:00</span><small id="hint">جاهز؟</small></div>
+</div>
+<div class="fin hide" id="fin">🎉 فضّيتها! سجّلنا لك التحدي</div>
+<button class="btn" id="start">ابدأ ⏱️</button>
+<button class="btn sec hide" id="doneBtn">خلصتها ✅</button>
+<button class="btn sec" id="skip">تحدي ثاني 🔄</button>
+</div>
+</section>
+</main>
+<script>
+var C={
+"غرفة":["🛏️",["رتّب سريرك ورتّب المخدات","اجمع الملابس المرمية على الأرض","رتّب الطاولة الجنب السرير","نظّف أرضية الغرفة من أي شي مرمي","رتّب رف واحد بس في الدولاب","اجمع الأكواب والصحون من غرفتك"]],
+"مطبخ":["🍳",["فضّي المجلى ونظّفه","رتّب درج واحد في المطبخ","امسح الكاونتر وشيل الزايد","رتّب الثلاجة وارمي المنتهي","اغسل كل الصحون المتراكمة"]],
+"جوال":["📱",["احذف ٢٠ صورة مالها داعي","امسح التطبيقات الي ما تستخدمها","رتّب الشاشة الرئيسية","نظّف الواتساب من الملفات الكبيرة","الغِ متابعة ١٠ حسابات تزعجك"]],
+"شنطة":["🎒",["فضّي شنطتك وشيل الزبالة","رتّب محفظتك وشيل الايصالات","رتّب شنطة اللابتوب والشواحن","رتّب الدرج الي فيه الأغراض العشوائية"]],
+"ورق":["🗂️",["رتّب أوراق مكتبك","مزّق الأوراق القديمة","رتّب الفواتير في مكان واحد","رتّب الايميل: امسح ٣٠ رسالة"]],
+"سيارة":["🚗",["شيل الزبالة من السيارة","رتّب الشنطة الخلفية","نظّف التابلو والمقاعد","طلّع الأغراض الي نسيتها بالسيارة"]],
+"ملابس":["👕",["اختر ٥ قطع ما تلبسها وتبرع بها","رتّب الجوارب والملابس الداخلية","علّق الملابس المرمية على الكرسي","رتّب الأحذية عند الباب"]],
+"ذهن":["🧠",["اكتب كل الي في بالك في ورقة","رتّب مهام بكرا","اكتب ٣ أشياء مأجلها وسوي وحدة","رتّب أسبوعك في ٥ نقاط"]]
+};
+var cat=null,cur=null,tm=null,end=0,TOTAL=300;
+function $(i){return document.getElementById(i)}
+var S={done:0,min:0,streak:0,last:""};
+try{var r=localStorage.getItem("karkaba");if(r)S=JSON.parse(r)}catch(e){}
+function save(){try{localStorage.setItem("karkaba",JSON.stringify(S))}catch(e){}}
+function stats(){$("sDone").textContent=S.done;$("sStreak").textContent=S.streak;$("sMin").textContent=S.min}
+var h="";Object.keys(C).forEach(function(n){h+='<button class="tile" data-c="'+n+'"><i>'+C[n][0]+'</i><span>'+n+'</span></button>'});$("grid").innerHTML=h;
+$("grid").onclick=function(e){var b=e.target.closest(".tile");if(b){cat=b.getAttribute("data-c");pick()}};
+$("rand").onclick=function(){cat=null;pick()};
+function pick(){var ks=Object.keys(C),k=cat||ks[Math.floor(Math.random()*ks.length)],l=C[k][1],t;
+do{t=l[Math.floor(Math.random()*l.length)]}while(t===cur&&l.length>1);cur=t;
+$("pEmo").textContent=C[k][0];$("pCat").textContent=k;$("pTask").textContent=t;
+stop();show(TOTAL);$("hint").textContent="جاهز؟";
+$("home").classList.add("hide");$("play").classList.remove("hide");
+$("fin").classList.add("hide");$("doneBtn").classList.add("hide");$("start").classList.remove("hide")}
+$("skip").onclick=pick;
+$("back").onclick=function(){stop();$("play").classList.add("hide");$("home").classList.remove("hide")};
+function show(s){var m=Math.floor(s/60),x=s%60;$("clock").textContent=m+":"+(x<10?"0":"")+x;$("arc").style.strokeDashoffset=565.5*(1-s/TOTAL)}
+function stop(){if(tm){clearInterval(tm);tm=null}}
+function tick(){var s=Math.max(0,Math.ceil((end-Date.now())/1000));show(s);if(s<=0){stop();finish(true)}}
+function finish(auto){var left=Math.max(0,Math.ceil((end-Date.now())/1000));stop();
+$("fin").classList.remove("hide");$("start").classList.add("hide");$("doneBtn").classList.add("hide");$("hint").textContent="برافو";
+try{navigator.vibrate&&navigator.vibrate([300,100,300])}catch(e){}
+var d=new Date().toDateString(),y=new Date(Date.now()-864e5).toDateString();
+if(S.last!==d){S.streak=(S.last===y)?S.streak+1:1;S.last=d}
+S.done++;S.min+=auto?5:Math.max(1,Math.round((TOTAL-left)/60));
+save();stats();if(auto)show(0)}
+$("start").onclick=function(){end=Date.now()+TOTAL*1000;stop();tm=setInterval(tick,250);tick();$("hint").textContent="يلا يلا!";$("start").classList.add("hide");$("doneBtn").classList.remove("hide")};
+$("doneBtn").onclick=function(){finish(false)};
+stats();
+</script>
+</body>
+</html>
